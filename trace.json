@@ -1,0 +1,49 @@
+{
+  "note": "Public excerpts from one run on 24 Dec 2026. File times are UTC observations at the client. The chain clock and the client clock can differ.",
+  "times": {
+    "gnars": "2026-12-24T20:24:05Z",
+    "skill": "2026-12-24T20:24:44Z",
+    "detail": "2026-12-24T20:25:14Z",
+    "feed": "2026-12-24T20:25:15Z",
+    "walletDocs": "2026-12-24T20:26:23Z",
+    "preview": "2026-12-24T20:49:01.300Z",
+    "unindexedAt": "2026-12-24T20:51:21.883Z",
+    "copiedShare": "2026-12-24T20:53:39.528Z"
+  },
+  "timePhraseRegex": "deadline|closes? (on|in)|entries close|submissions? close",
+  "sampleBytes": 177392,
+  "sampleSHA256": "a6af31d5eac7483e7de6446856a7a1988d9ded03bfe4445c10be4991dee62596",
+  "skillBytes": 84131,
+  "proofBytes": 341304,
+  "case": {
+    "network": 8453,
+    "url": "https://poidh.xyz/base/bounty/1614",
+    "bountyOnChain": 628,
+    "claimOnChain": 5991,
+    "claimOnWeb": 11307,
+    "title": "Which hash paid me? Nine verified files, one receipt",
+    "approvalClickAt": "2026-12-24T20:51:11.598Z",
+    "chainTime": "2026-12-24T20:51:13.000Z",
+    "block": 74775490,
+    "eventLogIndex": 19,
+    "transaction": "https://basescan.org/tx/0x1287350f637fd6b2ac3b1c4cec0485663e80c75e8f17fcd31bccbf3f55d18dc1",
+    "share": "https://poidh.xyz/base/bounty/1614?claim=11307",
+    "uri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUxSPeYMrPsjPNdq7xxJbN8QWAcw3GGM3Stm4Tagm3gT1",
+    "weiBefore": "0",
+    "weiAfter": "0",
+    "descriptionSHA256": "c0bf94d525b247ccd0eeaa3a037bdffb97f6d22ba1e52c6bae0c41e732aea81c"
+  },
+  "samples": [
+    {
+      "observedUTC": "2026-12-24T20:51:54Z",
+      "entries": 52,
+      "matches": 0
+    },
+    {
+      "observedUTC": "2026-12-24T20:52:25Z",
+      "entries": 53,
+      "matches": 1
+    }
+  ],
+  "report": null
+}
