@@ -45,5 +45,50 @@
       "matches": 1
     }
   ],
-  "report": null
+  "report": {
+    "network": 42161,
+    "url": "https://poidh.xyz/arbitrum/bounty/351",
+    "bountyOnChain": 171,
+    "claimOnChain": 777,
+    "claimOnWeb": 1211,
+    "title": "Wait for the index. One proof, two IDs and a missing minute.",
+    "approvalClickAt": "2026-12-24T21:10:17.024Z",
+    "chainTime": "2026-12-24T21:10:19.000Z",
+    "block": 536396503,
+    "eventLogIndex": 7,
+    "transaction": "https://arbiscan.io/tx/0x32933e1007c1fee1ac23359617589b68f7ebd308503dad6dd031755c4d84bbb5",
+    "share": "https://poidh.xyz/arbitrum/bounty/351?claim=1211",
+    "uri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYuj9vf6Em8qfkmNeZ8fu4GDZt4YhvHARifzWwyWUnpyY",
+    "weiBefore": "0",
+    "weiAfter": "0",
+    "descriptionSHA256": "98bc8ea5c5bc1ba483bb2bf2baba69b8907e4c708a0d08383c221261d6bfefa2",
+    "samples": [
+      {
+        "date": "2026-12-24T21:10:45Z",
+        "age": 44,
+        "vercelCache": "HIT",
+        "entries": 9,
+        "matches": 0
+      },
+      {
+        "date": "2026-12-24T21:11:05Z",
+        "age": 64,
+        "vercelCache": "STALE",
+        "entries": 9,
+        "matches": 0
+      },
+      {
+        "date": "2026-12-24T21:11:08Z",
+        "age": 2,
+        "vercelCache": "HIT",
+        "entries": 10,
+        "matches": 1
+      }
+    ],
+    "proofBytes": 159682,
+    "shareCopiedUTC": "2026-12-24T21:11:27.202Z",
+    "sourceBefore": "https://github.com/CedarloopDataAI/wait-for-the-index/tree/39767620812ad23f29ca16644fc275fd618b4eae",
+    "firstPublication": "2026-12-24T21:05:32.990Z",
+    "receiptEditionPrepared": "2026-12-24T21:12:19+00:00"
+  }
 }
